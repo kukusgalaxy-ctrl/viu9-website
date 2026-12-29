@@ -1,0 +1,120 @@
+import type { LensOption } from "../types";
+
+export const LENS_OPTIONS: LensOption[] = [
+  {
+    id: "zero-bluecut",
+    type: "zero-power",
+    brand: "VIU 9 ClearShield",
+    tier: "Blue-Cut Anti-Glare",
+    index: "1.56",
+    tagline: "Zero power everyday screen protection for laptops & phones",
+    features: [
+      "Filters harmful blue-violet light",
+      "Anti-reflective & UV400 coating",
+      "Hydrophobic smudge-resistant layer",
+    ],
+    price: 499,
+    warranty: "6 months coating warranty",
+    recommended: true,
+  },
+  {
+    id: "sv-essential",
+    type: "single-vision",
+    brand: "VIU 9 Optical Lab",
+    tier: "Essential CR-39 Hard Coat",
+    index: "1.50",
+    tagline: "Honest everyday prescription lenses — zero hidden upsells",
+    features: [
+      "Scratch-resistant hard coat",
+      "Standard anti-glare finish",
+      "Optometrist verified before dispatch",
+    ],
+    price: 599,
+    warranty: "6 months warranty",
+  },
+  {
+    id: "sv-crizal-rock",
+    type: "single-vision",
+    brand: "Essilor Crizal",
+    tier: "Crizal Rock Thin 1.60",
+    index: "1.60",
+    tagline: "Ultra-durable, thin lenses built for heavy daily wear",
+    features: [
+      "High scratch & smudge resistance",
+      "20% thinner for powers up to ±4.00",
+      "UV400 + crisp night-driving clarity",
+    ],
+    price: 1699,
+    warranty: "1-year Essilor authenticity warranty",
+    recommended: true,
+  },
+  {
+    id: "sv-zeiss-duravision",
+    type: "single-vision",
+    brand: "Zeiss",
+    tier: "DuraVision Platinum 1.67",
+    index: "1.67",
+    tagline: "Precision German optics engineered for high & cylindrical powers",
+    features: [
+      "35% thinner & feather-light profile",
+      "Flagship anti-static dust-free coating",
+      "High astigmatism & power accuracy",
+    ],
+    price: 2999,
+    warranty: "1-year Zeiss warranty + free remake",
+  },
+  {
+    id: "prog-hoya-sync",
+    type: "progressive",
+    brand: "Hoya",
+    tier: "Amplitude Freeform Progressive",
+    index: "1.60",
+    tagline: "Seamless distance, screen & reading zones in one lens",
+    features: [
+      "Wide corridor for faster adaptation",
+      "Anti-glare + UV400 protection",
+      "Individual fitting checked by optometrist",
+    ],
+    price: 3499,
+    warranty: "1-year adaptation & coating warranty",
+    recommended: true,
+  },
+  {
+    id: "bifocal-d-segment",
+    type: "bifocal",
+    brand: "VIU 9 Optical Lab",
+    tier: "Kryptok / D-Segment Bifocal",
+    index: "1.56",
+    tagline: "Reliable dual-vision clarity for distance and close reading",
+    features: [
+      "Crisp near-vision reading segment",
+      "Anti-reflective everyday coating",
+      "Optometrist power verification",
+    ],
+    price: 1199,
+    warranty: "6 months warranty",
+  },
+];
+
+export const LENS_TYPES = [
+  {
+    id: "zero-power" as const,
+    title: "Zero Power (Screen)",
+    description: "No prescription — blue-cut & anti-glare comfort for screens",
+  },
+  {
+    id: "single-vision" as const,
+    title: "Single Vision",
+    description: "For distance, near reading, or everyday power (±20.00)",
+  },
+  {
+    id: "progressive" as const,
+    title: "Progressive",
+    description: "No visible line — smooth transition for distance, PC & reading",
+  },
+  {
+    id: "bifocal" as const,
+    title: "Bifocal",
+    description: "Classic two-zone lens with clear reading segment",
+  },
+];
