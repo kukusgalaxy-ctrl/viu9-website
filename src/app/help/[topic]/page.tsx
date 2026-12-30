@@ -28,12 +28,33 @@ const TOPICS: Record<
     ],
   },
   shipping: {
-    title: "Shipping, Dispatch & COD",
+    title: "Shipping, Payments & COD",
     lead: "Because we hold wholesale stock directly, popular frames ship the very same day.",
     bullets: [
+      "Accepted payment methods: Google Pay (GPay), PhonePe, Paytm, other UPI apps, Visa/Mastercard/RuPay cards, Partial Prepaid (₹199 advance), and Cash on Delivery.",
       "Free pan-India shipping on orders ₹799 and above (₹79 flat below ₹799).",
       "Typical delivery: 3–5 business days for metros & major towns, 4–7 days for remote pincodes.",
-      "Partial Prepaid (₹199 advance), Full UPI, and Cash on Delivery supported.",
+      "We never ask for card PIN, CVV, or OTP on chat or phone calls.",
+    ],
+  },
+  privacy: {
+    title: "Privacy Policy",
+    lead: "How VIU 9 protects your personal and prescription information (aligned with India's DPDP Act principles).",
+    bullets: [
+      "We collect only the details needed to fulfill orders, verify prescriptions, handle repairs, and support wholesale trade accounts.",
+      "Camera previews on the Face-Shape Finder stay 100% inside your browser — video frames are never uploaded or stored.",
+      "Card numbers, CVV, and UPI PINs are never collected by VIU 9 directly; online payments go through PCI-DSS compliant payment partners.",
+      "You may request correction or deletion of your contact or prescription data anytime by emailing kukusgalaxy@gmail.com or messaging +91 88677 32045.",
+    ],
+  },
+  terms: {
+    title: "Terms & Conditions",
+    lead: "Clear, fair rules for retail shoppers and VIU 9 Trade wholesale partners.",
+    bullets: [
+      "All retail prices are displayed in INR inclusive of applicable taxes unless marked 'excl. GST' on the B2B Trade portal.",
+      "Prescription orders require accurate power details or an optometrist-verified prescription; free remake applies for lab accuracy errors.",
+      "B2B wholesale rates and MOQs are reserved for verified optical retailers subject to stock availability and invoice confirmation.",
+      "14-day return/exchange eligibility requires unworn items in original packaging (hygiene spare parts excluded unless defective).",
     ],
   },
   faq: {

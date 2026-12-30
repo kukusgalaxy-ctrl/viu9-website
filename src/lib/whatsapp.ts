@@ -37,13 +37,32 @@ function formatRx(rx?: Prescription | "upload-later" | "email-later"): string {
   return `OD(R): ${r.sph || "0.00"}/${r.cyl || "0.00"}×${r.axis || "0"} | OS(L): ${l.sph || "0.00"}/${l.cyl || "0.00"}×${l.axis || "0"} | PD: ${rx.pd || "—"}`;
 }
 
+export type PaymentMode =
+  | "gpay"
+  | "phonepe"
+  | "paytm"
+  | "upi"
+  | "card"
+  | "partial-prepaid"
+  | "cod";
+
+export const PAYMENT_LABELS: Record<PaymentMode, string> = {
+  gpay: "Google Pay (GPay)",
+  phonepe: "PhonePe",
+  paytm: "Paytm",
+  upi: "Other UPI App (BHIM / Cred / UPI ID)",
+  card: "Credit / Debit Card (Visa, Mastercard, RuPay)",
+  "partial-prepaid": "Partial Prepaid (₹199 UPI advance + balance on delivery)",
+  cod: "Cash on Delivery (WhatsApp confirmation)",
+};
+
 export function buildCartCheckoutMessage(params: {
   lines: { line: CartLine; name: string; sku: string }[];
   subtotal: number;
   discount: number;
   shipping: number;
   total: number;
-  paymentMode: "cod" | "partial-prepaid" | "upi-full";
+  paymentMode: PaymentMode;
   customer: {
     name: string;
     phone: string;
@@ -64,12 +83,7 @@ export function buildCartCheckoutMessage(params: {
     })
     .join("\n");
 
-  const payLabel =
-    paymentMode === "partial-prepaid"
-      ? "Partial Prepaid (₹199 advance + balance on delivery)"
-      : paymentMode === "upi-full"
-        ? "UPI / Bank Transfer (full prepaid)"
-        : "Cash on Delivery (WhatsApp confirmation)";
+  const payLabel = PAYMENT_LABELS[paymentMode];
 
   return [
     `Hello VIU 9! New order request:`,

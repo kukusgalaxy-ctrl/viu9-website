@@ -38,6 +38,9 @@ npm run start
 - `/trade`, `/trade/catalog` — B2B wholesale trade portal with MOQ validation
 - `/cart`, `/checkout`, `/account`, `/about`, `/help/[topic]`
 
-## Documents
-- [VIU9_Master_Plan.md](docs/VIU9_Master_Plan.md) — Combined business strategy, Lenskart vs Titan Eye+ comparison, and website architecture plan.
-- [frontend_implementation_plan.md](docs/frontend_implementation_plan.md) — Frontend implementation plan.
+## Security
+See [SECURITY.md](SECURITY.md) for vulnerability reporting and current security posture.
+Production HTTP security headers (`HSTS`, `CSP`, `X-Frame-Options`, `Permissions-Policy`, etc.) are configured in [vercel.json](vercel.json).
+
+## Accepted Payment Methods (Checkout Flow)
+Google Pay (GPay), PhonePe, Paytm, other UPI apps, Credit / Debit Card (Visa, Mastercard, RuPay), Partial Prepaid (₹199 advance), and Cash on Delivery (COD). No raw card numbers or UPI PINs are collected directly on the site.

@@ -102,14 +102,32 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm text-white/75">
               <li><Link href="/help/returns" className="hover:text-white">14-Day Returns</Link></li>
               <li><Link href="/help/warranty" className="hover:text-white">1-Year Warranty</Link></li>
-              <li><Link href="/help/shipping" className="hover:text-white">Shipping &amp; COD</Link></li>
+              <li><Link href="/help/shipping" className="hover:text-white">Shipping, Payments &amp; COD</Link></li>
               <li><Link href="/help/faq" className="hover:text-white">Prescription FAQ</Link></li>
+              <li><Link href="/help/privacy" className="hover:text-white">Privacy Policy</Link></li>
+              <li><Link href="/help/terms" className="hover:text-white">Terms &amp; Conditions</Link></li>
               <li><Link href="/account" className="hover:text-white">Track Order</Link></li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 pb-8 lg:pr-44 text-xs text-white/50 sm:flex-row">
+        <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-white/10 pt-6">
+          <span className="text-[11px] uppercase tracking-widest text-white/50 mr-2">
+            Accepted Payments
+          </span>
+          {["GPay", "PhonePe", "Paytm", "UPI", "Visa / Mastercard / RuPay", "COD"].map(
+            (method) => (
+              <span
+                key={method}
+                className="rounded-md border border-white/15 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-white/80"
+              >
+                {method}
+              </span>
+            )
+          )}
+        </div>
+
+        <div className="mt-6 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 pb-8 lg:pr-44 text-xs text-white/50 sm:flex-row">
           <p>© {new Date().getFullYear()} VIU 9 Eyewear. All rights reserved.</p>
           <p>Demo storefront using sample catalogue data · Checkout routes directly via WhatsApp</p>
         </div>
