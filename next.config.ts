@@ -1,11 +1,11 @@
 import type { NextConfig } from "next";
 
+const isStaticExport = process.env.STATIC_EXPORT === "true";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
-  output: "export",
+  ...(isStaticExport ? { output: "export", trailingSlash: true } : {}),
   basePath,
-  trailingSlash: true,
   poweredByHeader: false,
   images: {
     unoptimized: true,

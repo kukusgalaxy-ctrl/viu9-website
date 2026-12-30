@@ -30,8 +30,16 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Exclude dynamic API routes for static GitHub Pages export
+        run: |
+          if [ -d src/app/api ]; then
+            rm -rf /tmp/viu9-api-backup
+            mv src/app/api /tmp/viu9-api-backup
+          fi
+
       - name: Build static export for GitHub Pages
         env:
+          STATIC_EXPORT: "true"
           NEXT_PUBLIC_BASE_PATH: /viu9-website
         run: npm run build
 

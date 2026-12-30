@@ -38,9 +38,9 @@ npm run start
 - `/trade`, `/trade/catalog` — B2B wholesale trade portal with MOQ validation
 - `/cart`, `/checkout`, `/account`, `/about`, `/help/[topic]`
 
-## Security
-See [SECURITY.md](SECURITY.md) for vulnerability reporting and current security posture.
-Production HTTP security headers (`HSTS`, `CSP`, `X-Frame-Options`, `Permissions-Policy`, etc.) are configured in [vercel.json](vercel.json).
+## Security & Backend
+- Security policy & headers: [SECURITY.md](SECURITY.md) and [vercel.json](vercel.json).
+- Backend API routes, Supabase RLS schema & go-live steps: [BACKEND_SETUP.md](BACKEND_SETUP.md) and [`.env.example`](.env.example).
 
 ## Accepted Payment Methods (Checkout Flow)
 Google Pay (GPay), PhonePe, Paytm, other UPI apps, Credit / Debit Card (Visa, Mastercard, RuPay), Partial Prepaid (₹199 advance), and Cash on Delivery (COD). No raw card numbers or UPI PINs are collected directly on the site.
